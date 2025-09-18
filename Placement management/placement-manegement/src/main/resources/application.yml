@@ -1,0 +1,2 @@
+server:
+  port: 8082  # Replace 8081 with your desired port
